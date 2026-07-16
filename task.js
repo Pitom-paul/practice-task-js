@@ -171,28 +171,156 @@
 //  }
 
 // Build a grading system using a marks variable (A+, A, B, C, F) — it must have at least 5 condition branches.
-let grade = 45;
-if ( grade >= 80 ) {
-    console.log('A+');
+// let grade = 45;
+// if ( grade >= 80 ) {
+//     console.log('A+');
     
-}
-else if ( grade >= 70 ) {
-    console.log('A');
+// }
+// else if ( grade >= 70 ) {
+//     console.log('A');
     
-}
-else if ( grade >= 60 ) {
-    console.log('B');
+// }
+// else if ( grade >= 60 ) {
+//     console.log('B');
     
-}
-else if ( grade >= 50 ) {
-    console.log('C');
+// }
+// else if ( grade >= 50 ) {
+//     console.log('C');
     
-}
-else if ( grade >= 40 ) {
-    console.log('D');
+// }
+// else if ( grade >= 40 ) {
+//     console.log('D');
+    
+// }
+// else{
+//     console.log('F');
+    
+// }
+// Using a bmi variable, determine the category — Underweight, Normal, Overweight, Obese (use if-else if).
+// let bmi = 30;
+// if ( bmi < 18.5 ) {
+//     console.log('Underweight');
+    
+// }
+// else if ( bmi < 24.9 ) {
+//     console.log('Normal');
+    
+// }
+// else if ( bmi < 29.9 ) {
+//     console.log('Overweight');
+    
+// }
+// else{
+//     console.log('obese');
+    
+// }
+
+// Using a month number (1-12), determine which season that month falls in (Winter, Summer, Monsoon, etc.).
+// let month = 11;
+// if ( month === 12 || month === 1 || month === 2 ) {
+//     console.log('winter');
+    
+// }
+// else if (  month === 3 || month === 4 || month === 5 ) {
+//     console.log('Summer');
+    
+// }
+// else if (  month === 6 || month === 7 || month === 8 || month === 9 ) {
+//     console.log('Monsoon');
+    
+// }
+// else if (  month === 10 || month === 11  ) {
+//     console.log('Autumn');
+    
+// }
+// Using age and hasID, use nested if-else to check whether someone is eligible to vote.
+// let age = 10;
+// let hasID = true;
+// if ( age >= 18 ) {
+//     if (hasID = true) {
+//         console.log('Vote Now');
+        
+//     }
+    
+// }
+// else{
+//     console.log('Muri Kha');
+    
+// }
+// Using isLoggedIn and isAdmin, build a nested condition — if logged in and admin, print "Admin Dashboard"; if logged in but not admin, print "User Dashboard"; if not logged in, print "Please Login".
+// let isLoggedIn = true;
+// let isAdmin = false;
+// if ( isLoggedIn ) {
+//         if (isAdmin) {
+//             console.log('Admin DashBoard');
+//         }
+//         else{
+//             console.log('User Dashboard');
+            
+//         }   
+// }
+
+// else{
+//     console.log('Please Login');
+    
+// }
+// Determine whether a number is even or odd using the ternary operator.
+// let num = 30;
+// num <=20 ? console.log('even') : console.log('odd');
+// ;
+// Using age, determine "Adult" or "Minor" using the ternary operator.
+// let age = 17;
+// age >= 18 ? console.log('Adult') : console.log('Minor');
+// ;
+//  If the price is greater than 1000, print "Expensive", otherwise "Affordable" — write this using a ternary operator.
+// let price = 2000;
+// price > 1000 ? console.log('expensive') : console.log('Affordable');
+// ;
+// Using hasPermission, use the ! operator to print "Access Denied" if permission is not granted.
+// let hasPermission = false;
+// if ( !hasPermission) {
+//     console.log('Access Denied');
+    
+// }
+// else{
+//     console.log('Not Granted');
+    
+// }
+// Using isOnline, use the NOT operator to print "User is offline".
+// let isOnline  = false;
+// if (!isOnline) {
+//     console.log('User is offline');
+    
+// }
+// Build a simple discount system: if cart total is above 1000 AND the user is a member, apply a 20% discount; if only above 1000, apply a 10% discount; otherwise, no discount — use logical operators combined with if-else if.
+// let cartTotal = 900;
+// let isMember = false;
+// if (cartTotal > 1000 && isMember) {
+//     console.log('20% discount');
+    
+// }
+// else if (cartTotal == 1000 ) {
+//     console.log('10% discount');
+    
+// }
+// else{
+//     console.log('No discount');
+    
+// }
+// Build a simple login + role-check system that verifies username/password and shows a different message based on admin/user role — combine everything from this module (comparison, logical operators, if-else, ternary).
+let userName = "Pitom";
+let passWord = 1234;
+ let isAdmin = true;
+if (userName === "Pitom" && passWord === 1234 ) {
+    console.log('Login Successful');
+   
+    isAdmin ? console.log('Admin') : console.log('Normal User');
+    
     
 }
 else{
-    console.log('F');
+    console.log('Login Failed');
     
 }
+
+ 
